@@ -1,0 +1,36 @@
+# --- Python Core ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment (CRITICAL) ---
+# Keeps your 5,000+ library files out of the repo
+.venv/
+venv/
+env/
+
+# --- Environment Variables (CRITICAL) ---
+# Never commit your passwords or keys!
+.env
+.env.local
+
+# --- Django ---
+# Local database (don't upload your test data)
+*.sqlite3
+db.sqlite3
+
+# Static/Media files (if you add file uploads later)
+media/
+static/
+
+# --- VS Code ---
+# Your personal editor settings
+.vscode/
+
+# --- Logs ---
+*.log
+
+# --- Mac/Windows System Files ---
+.DS_Store
+Thumbs.db
+
